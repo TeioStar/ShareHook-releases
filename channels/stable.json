@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channel": "stable",
   "packageName": "com.sharehook.app",
-  "versionCode": 10,
-  "versionName": "0.0.4",
+  "versionCode": 11,
+  "versionName": "0.0.5",
   "minSdk": 26,
-  "publishedAt": "2026-12-30T14:29:43Z",
-  "changelog": "本次更新 · 按方案 A 极简分组列表版重构设置页并隔离调试开关 (#11)",
-  "apkUrl": "https://github.com/TeioStar/ShareHook-releases/releases/download/v0.0.4/ShareHook-0.0.4.apk",
-  "sha256": "85a0fc8980027f4803d4ce9961f64b17743d5bb20b47930ae685b0ebe26cc37d",
-  "sizeBytes": 12803778
+  "publishedAt": "2026-12-30T23:52:03Z",
+  "changelog": "本次更新 · 记录页多维脉搏工作台与自定义本地记录保留条数（默认 100 条） (#12)",
+  "apkUrl": "https://github.com/TeioStar/ShareHook-releases/releases/download/v0.0.5/ShareHook-0.0.5.apk",
+  "sha256": "749eca5e1c2a8682893e30ac913767087213c7f4636a726ad7b8bb4185a718bc",
+  "sizeBytes": 12902078
 }
