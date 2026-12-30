@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "channel": "dev",
+  "packageName": "com.sharehook.app",
+  "versionCode": 2,
+  "versionName": "0.1.0-dev.2+d3b6af9",
+  "minSdk": 26,
+  "publishedAt": "2026-12-30T00:03:28Z",
+  "changelog": "本次更新 · 支持双通道签名发版与 Android 应用内安全更新 (#3)",
+  "apkUrl": "https://github.com/TeioStar/ShareHook-releases/releases/download/dev-2/ShareHook-0.1.0-dev.2+d3b6af9.apk",
+  "sha256": "3dd8b9278ed3fe8a9629b915bdd32d776f6c91664ac589f2ce70aaea8e04ce01",
+  "sizeBytes": 12525174
+}
