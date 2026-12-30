@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channel": "stable",
   "packageName": "com.sharehook.app",
-  "versionCode": 7,
-  "versionName": "0.0.1",
+  "versionCode": 8,
+  "versionName": "0.0.2",
   "minSdk": 26,
-  "publishedAt": "2026-12-30T13:56:03Z",
-  "changelog": "本次更新 · feat(release): 从 v0.0.1 自动递增正式版并延续安装版本号 (#9)",
-  "apkUrl": "https://github.com/TeioStar/ShareHook-releases/releases/download/v0.0.1/ShareHook-0.0.1.apk",
-  "sha256": "491b37c41ecd4179b400af5a52f9441252e43b6ce0dfbb4b55e0208e6dfef444",
+  "publishedAt": "2026-12-30T14:02:04Z",
+  "changelog": "本次更新 · 回到应用时按剪贴板变化自动投递，默认关闭 (#8)",
+  "apkUrl": "https://github.com/TeioStar/ShareHook-releases/releases/download/v0.0.2/ShareHook-0.0.2.apk",
+  "sha256": "aea8e5680bf8bcb5a63a46b44688a6500efa8fc8796e983263b3db7428ba8b88",
   "sizeBytes": 12705474
 }

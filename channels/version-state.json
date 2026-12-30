@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
+  "versionCode": 8,
   "sources": {
     "dev": "713e86b9fdbe600694a1bca6e4ed48f17158122b",
-    "stable": "58ac923a8ba326fae5142fc60d29858425d82233"
+    "stable": "4a5853cf47ac12ace5b48099de7cfa1b43cdb859"
   }
 }
