@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channel": "dev",
   "packageName": "com.sharehook.app",
-  "versionCode": 4,
-  "versionName": "0.1.0-dev.4+ac29777",
+  "versionCode": 5,
+  "versionName": "0.1.0-dev.5+ea839d1",
   "minSdk": 26,
-  "publishedAt": "2026-12-30T06:27:04Z",
-  "changelog": "本次更新 · 移除全仓防截屏并新增分享调试模式（方案 C 单栈工作台） (#5)",
-  "apkUrl": "https://github.com/TeioStar/ShareHook-releases/releases/download/dev-4/ShareHook-0.1.0-dev.4+ac29777.apk",
-  "sha256": "d040553be5f98b1f4c421b95b7b24979ccf8c09901a4d18ad4cf40cb4ac0ba8f",
-  "sizeBytes": 12656326
+  "publishedAt": "2026-12-30T08:03:24Z",
+  "changelog": "本次更新 · 新增进入应用自动识别剪贴板链接与放宽系统分享 MIME 兼容 (#6)",
+  "apkUrl": "https://github.com/TeioStar/ShareHook-releases/releases/download/dev-5/ShareHook-0.1.0-dev.5+ea839d1.apk",
+  "sha256": "f22a6524af6d899dd0c2f23e082b7d178b0c2e6e4f59b6339d88e276899a9bfe",
+  "sizeBytes": 12705498
 }
