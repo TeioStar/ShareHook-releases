@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channel": "stable",
   "packageName": "com.sharehook.app",
-  "versionCode": 9,
-  "versionName": "0.0.3",
+  "versionCode": 10,
+  "versionName": "0.0.4",
   "minSdk": 26,
-  "publishedAt": "2026-12-30T14:09:50Z",
-  "changelog": "本次更新 · 重构路由页为双视图工作台与实时路由探照灯 (#10)",
-  "apkUrl": "https://github.com/TeioStar/ShareHook-releases/releases/download/v0.0.3/ShareHook-0.0.3.apk",
-  "sha256": "0720d782e38ae8331837c64cd1e4792cc8c2b71e929ab4baf49b5d53f8f42c1d",
-  "sizeBytes": 12771010
+  "publishedAt": "2026-12-30T14:29:43Z",
+  "changelog": "本次更新 · 按方案 A 极简分组列表版重构设置页并隔离调试开关 (#11)",
+  "apkUrl": "https://github.com/TeioStar/ShareHook-releases/releases/download/v0.0.4/ShareHook-0.0.4.apk",
+  "sha256": "85a0fc8980027f4803d4ce9961f64b17743d5bb20b47930ae685b0ebe26cc37d",
+  "sizeBytes": 12803778
 }
