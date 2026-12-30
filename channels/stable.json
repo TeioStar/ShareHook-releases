@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "packageName": "com.sharehook.app",
+  "versionCode": 7,
+  "versionName": "0.0.1",
+  "minSdk": 26,
+  "publishedAt": "2026-12-30T13:56:03Z",
+  "changelog": "本次更新 · feat(release): 从 v0.0.1 自动递增正式版并延续安装版本号 (#9)",
+  "apkUrl": "https://github.com/TeioStar/ShareHook-releases/releases/download/v0.0.1/ShareHook-0.0.1.apk",
+  "sha256": "491b37c41ecd4179b400af5a52f9441252e43b6ce0dfbb4b55e0208e6dfef444",
+  "sizeBytes": 12705474
+}
