@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "channel": "stable",
   "packageName": "com.sharehook.app",
-  "versionCode": 11,
-  "versionName": "0.0.5",
+  "versionCode": 12,
+  "versionName": "0.0.6",
   "minSdk": 26,
-  "publishedAt": "2026-12-30T23:52:03Z",
-  "changelog": "本次更新 · 记录页多维脉搏工作台与自定义本地记录保留条数（默认 100 条） (#12)",
-  "apkUrl": "https://github.com/TeioStar/ShareHook-releases/releases/download/v0.0.5/ShareHook-0.0.5.apk",
-  "sha256": "749eca5e1c2a8682893e30ac913767087213c7f4636a726ad7b8bb4185a718bc",
-  "sizeBytes": 12902078
+  "publishedAt": "2027-01-02T01:00:29Z",
+  "changelog": "本次更新 · feat: 完整配置明文 JSON 导入导出、严格预检与一键撤销 (#13)",
+  "apkUrl": "https://github.com/TeioStar/ShareHook-releases/releases/download/v0.0.6/ShareHook-0.0.6.apk",
+  "sha256": "2f68676118fbd531b466b374d3595cc67a204c0391e2b078cdfecb478f700f2a",
+  "sizeBytes": 13000806
 }
